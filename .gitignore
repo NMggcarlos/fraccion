@@ -1,0 +1,40 @@
+# Creado por https://www.toptal.com/developers/gitignore/api/netbeans,java
+# Editar en https://www.toptal.com/developers/gitignore?templates=netbeans,java
+
+### Java ###
+# Archivo de clase compilado
+*.class
+
+# Archivo de registro
+*.log
+
+# Archivos BlueJ
+*.ctxt
+
+# Herramientas móviles para Java (J2ME)
+.mtj.tmp/
+
+# Archivos del paquete #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Registros de fallos de la máquina virtual, consulte http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+replay_pid*
+
+### NetBeans ###
+**/nbproject/private/
+**/nbproject/Makefile-*.mk
+**/nbproject/Package-*.bash
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Fin de https://www.toptal.com/developers/gitignore/api/netbeans,java
